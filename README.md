@@ -2,7 +2,7 @@
 
 **Connectivity disruptions · Causal inference · Spatial econometrics · Northern Canada**
 
-This repository contains the reproducible workflow for the research project:
+This repository is the public-facing research package in development for the research project:
 
 > **Rail Connectivity Disruptions and Demographic Resilience in Remote Canada: Quasi-Experimental Evidence from the Hudson Bay Railway Corridor, 1996–2021**
 
@@ -18,15 +18,21 @@ The project studies the temporary loss of rail connectivity between Gillam and C
 
 The analysis combines a harmonized longitudinal Census subdivision panel with GIS-based infrastructure and accessibility measures.
 
-Applied spatial analysis ([Elhorst, 2014](https://doi.org/10.1007/978-3-642-40340-8)) and quasi-experimental DiD and event-study methods ([Ashenfelter & Card, 1985](https://davidcard.berkeley.edu/papers/train-prog-estimates.pdf); [Delgado & Florax, 2015](https://doi.org/10.1016/j.econlet.2015.10.035)), testing robustness to alternative comparison groups.
+Applied spatial analysis ([Elhorst, 2014](https://doi.org/10.1007/978-3-642-40340-8)) and baseline DiD ([Ashenfelter & Card, 1985](https://davidcard.berkeley.edu/papers/train-prog-estimates.pdf)), with preliminary spatial DiD estimates of direct and spillover effects ([Delgado & Florax, 2015](https://doi.org/10.1016/j.econlet.2015.10.035)). Refining event-study and robustness analyses, treatment-effect heterogeneity, and distinctions between directly affected and indirectly exposed communities.
 
 ### Spatial exposure and heterogeneity
 
-The project examines treatment-effect heterogeneity by transportation access, remoteness, and network exposure. Spatial exposure and spillover measures are being developed to distinguish directly affected communities from indirectly exposed controls. The spatial DiD framework of Delgado and Florax provides a reference for direct and indirect treatment effects; implementation and robustness assessment remain work in progress.
+The project examines treatment-effect heterogeneity by transportation access, remoteness, and network exposure. Spatial exposure and spillover measures are being developed to distinguish directly affected communities from indirectly exposed controls. The spatial DiD framework of Delgado and Florax provides a reference for direct and indirect treatment effects; preliminary implementation is complete, while specification checks and inference remain work in progress.
 
 **Core methods:** `Spatial Analysis` · `Difference-in-Differences` · `Event Studies` · `Fixed Effects` · `Spatial Exposure`
 
 **Complementary diagnostics and robustness methods:** `Moran's I` · `LISA` · `Synthetic Control`
+
+## Public methods demonstration
+
+- [Synthetic-data TWFE and spatial DiD notebook](notebooks/00_synthetic_spatial_did_demo.ipynb) — runnable example comparing the baseline and spatial extension with explicit FWL residualization and municipality-clustered covariance. All simulated data and estimates are illustrative, not the actual Churchill study results. Install `numpy`, `pandas`, `scipy`, and `ipython` to run the notebook.
+
+The remaining numbered scripts in `code/` are scaffolding. The empirical research notebooks and underlying data are not yet included in the public package.
 
 ## Repository Structure
 
