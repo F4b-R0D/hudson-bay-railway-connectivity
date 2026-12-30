@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-title: "Hudson Bay Railway Connectivity Shock"
+title: "Rail Connectivity Disruptions and Socioeconomic Resilience in Remote Canada: Quasi-Experimental Evidence from the Hudson Bay Railway Corridor, 1996–2021"
 message: "If you use this replication package, please cite the project."
 type: software
 authors:
   - family-names: "Rodriguez"
     given-names: "Fabrizzio"
-repository-code: "https://github.com/F4b-R0D/yyy"
+repository-code: "https://github.com/F4b-R0D/hudson-bay-railway-connectivity"
